@@ -9,6 +9,8 @@
   --spotify-gradient: linear-gradient(135deg, #1DB954 0%, #191414 100%);
   --spotify-gradient-hover: linear-gradient(135deg, #191414 0%, #1DB954 100%);
   --background-color: #121212;
+  --success-color: var(--spotify-green);
+  --error-color: #E74C3C;
 }
 
 * {
