@@ -296,10 +296,7 @@ class PortfolioApp {
   }
 }
 
-// Initialize the application when DOM is fully loaded
-document.addEventListener('DOMContentLoaded', () => {
-  new PortfolioApp();
-});
+
 
 // Fallback for older browsers
 if (document.readyState === 'loading') {
