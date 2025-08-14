@@ -94,6 +94,20 @@ html {
   overflow: hidden;
 }
 
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-btn {
+  position: relative;
+  z-index: 3;
+}
+
+.hero::after {
+  pointer-events: none;
+}
+
 .hero-content h1 {
   font-size: 4rem;
   font-weight: 700;
